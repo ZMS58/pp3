@@ -28,6 +28,21 @@
   .slides { display:inline-block; margin-top:10px; font-weight:700; font-size:14px; color:var(--blue); text-decoration:none;
             border:1.5px solid #cfe0ec; background:#f3f9fd; border-radius:10px; padding:6px 14px; }
   .slides:hover { background:#e8f3fa; }
+
+  .ctl { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-top:10px; }
+  .qual { display:inline-flex; border:1.5px solid #d8dde1; border-radius:10px; overflow:hidden; background:#fff; }
+  .qual button { font-family:inherit; font-size:13px; font-weight:700; color:var(--muted); background:#fff; border:0;
+                 padding:7px 12px; cursor:pointer; }
+  .qual button.on { background:var(--ink); color:#fff; }
+  .dl { display:inline-block; font-weight:700; font-size:14px; color:var(--ink); text-decoration:none;
+        border:1.5px solid #d8dde1; background:#fff; border-radius:10px; padding:6px 14px; }
+  .dl:hover { background:#f2f4f6; }
+  .rev { background:#fff8ec; border:1.5px solid #e8d3a8; border-radius:18px; padding:20px 18px 16px; margin:26px 0 10px; }
+  .rev .tag { display:inline-block; font-size:12px; font-weight:800; color:#8a5a00; background:#fff2d4;
+              border:1.5px solid #dcbb75; border-radius:9px; padding:2px 10px; margin-bottom:8px; }
+  .rev h2 { margin:0 0 6px; font-size:clamp(19px,3vw,25px); font-weight:900; }
+  .rev p { margin:0 0 12px; color:var(--muted); font-size:clamp(13px,2vw,15px); line-height:1.7; }
+  .rev .meta { font-weight:700; color:#8a5a00; font-size:14px; }
   footer { text-align:center; color:var(--muted); font-size:13px; padding:0 20px 50px; }
 </style>
 </head>
@@ -48,7 +63,8 @@
         </div>
         <span class="dur">15:40</span>
       </div>
-      <video controls preload="none" playsinline src="v01-intro.mp4"></video>
+      <video controls preload="none" playsinline src="v01-intro.mp4" data-src-high="v01-intro.mp4" data-src-light="l-v01-intro.mp4" data-path="/pp3/v01-intro" data-title="يعني إيه Infection control؟"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v01-intro.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-intro-standard-precautions-slides.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l2">
@@ -61,7 +77,8 @@
         </div>
         <span class="dur">11:42</span>
       </div>
-      <video controls preload="none" playsinline src="v02-hai.mp4"></video>
+      <video controls preload="none" playsinline src="v02-hai.mp4" data-src-high="v02-hai.mp4" data-src-light="l-v02-hai.mp4" data-path="/pp3/v02-hai" data-title="العدوى المرتبطة بالرعاية الصحية (HAI)"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v02-hai.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-HAI-slides.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l3">
@@ -74,7 +91,8 @@
         </div>
         <span class="dur">3:06</span>
       </div>
-      <video controls preload="none" playsinline src="v03-spdef.mp4"></video>
+      <video controls preload="none" playsinline src="v03-spdef.mp4" data-src-high="v03-spdef.mp4" data-src-light="l-v03-spdef.mp4" data-path="/pp3/v03-spdef" data-title="تعريف Standard Precautions والـ 11 عنصر"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v03-spdef.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-StandardPrecautions-definition-slides.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l4">
@@ -87,7 +105,8 @@
         </div>
         <span class="dur">1:50</span>
       </div>
-      <video controls preload="none" playsinline src="v04-risk.mp4"></video>
+      <video controls preload="none" playsinline src="v04-risk.mp4" data-src-high="v04-risk.mp4" data-src-light="l-v04-risk.mp4" data-path="/pp3/v04-risk" data-title="تقييم خطر العدوى"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v04-risk.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-RiskAssessment-slides.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l5">
@@ -100,7 +119,8 @@
         </div>
         <span class="dur">8:56</span>
       </div>
-      <video controls preload="none" playsinline src="v05-handhygiene.mp4"></video>
+      <video controls preload="none" playsinline src="v05-handhygiene.mp4" data-src-high="v05-handhygiene.mp4" data-src-light="l-v05-handhygiene.mp4" data-path="/pp3/v05-handhygiene" data-title="نظافة اليدين بالتفصيل"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v05-handhygiene.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-HandHygiene-slides.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l6">
@@ -113,7 +133,8 @@
         </div>
         <span class="dur">2:41</span>
       </div>
-      <video controls preload="none" playsinline src="v06-resp.mp4"></video>
+      <video controls preload="none" playsinline src="v06-resp.mp4" data-src-high="v06-resp.mp4" data-src-light="l-v06-resp.mp4" data-path="/pp3/v06-resp" data-title="نظافة الجهاز التنفسي وآداب الكحة"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v06-resp.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-RespiratoryHygiene-slides.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l7">
@@ -126,7 +147,8 @@
         </div>
         <span class="dur">1:40</span>
       </div>
-      <video controls preload="none" playsinline src="v07-placement.mp4"></video>
+      <video controls preload="none" playsinline src="v07-placement.mp4" data-src-high="v07-placement.mp4" data-src-light="l-v07-placement.mp4" data-path="/pp3/v07-placement" data-title="توزيع المرضى"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v07-placement.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-PatientPlacement-slides.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l8">
@@ -139,7 +161,8 @@
         </div>
         <span class="dur">5:51</span>
       </div>
-      <video controls preload="none" playsinline src="v08-ppe.mp4"></video>
+      <video controls preload="none" playsinline src="v08-ppe.mp4" data-src-high="v08-ppe.mp4" data-src-light="l-v08-ppe.mp4" data-path="/pp3/v08-ppe" data-title="التجهيزات الوقائية الشخصية (PPE)"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v08-ppe.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-PPE-slides.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l9">
@@ -152,7 +175,8 @@
         </div>
         <span class="dur">2:16</span>
       </div>
-      <video controls preload="none" playsinline src="v09-aseptic.mp4"></video>
+      <video controls preload="none" playsinline src="v09-aseptic.mp4" data-src-high="v09-aseptic.mp4" data-src-light="l-v09-aseptic.mp4" data-path="/pp3/v09-aseptic" data-title="الأسلوب المعقّم (Aseptic Technique)"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v09-aseptic.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-AsepticTechnique-slides.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l10">
@@ -165,7 +189,8 @@
         </div>
         <span class="dur">4:27</span>
       </div>
-      <video controls preload="none" playsinline src="v10-injections.mp4"></video>
+      <video controls preload="none" playsinline src="v10-injections.mp4" data-src-high="v10-injections.mp4" data-src-light="l-v10-injections.mp4" data-path="/pp3/v10-injections" data-title="الحقن الآمن ومنع إصابات الأدوات الحادة"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v10-injections.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-SafeInjections-slides.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l11">
@@ -178,7 +203,8 @@
         </div>
         <span class="dur">5:30</span>
       </div>
-      <video controls preload="none" playsinline src="v11-environment.mp4"></video>
+      <video controls preload="none" playsinline src="v11-environment.mp4" data-src-high="v11-environment.mp4" data-src-light="l-v11-environment.mp4" data-path="/pp3/v11-environment" data-title="البيئة والمخلفات وإعادة تجهيز الأجهزة"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v11-environment.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-EnvironmentalSafety-slides.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l12">
@@ -191,7 +217,8 @@
         </div>
         <span class="dur">5:34</span>
       </div>
-      <video controls preload="none" playsinline src="v12-transmission.mp4"></video>
+      <video controls preload="none" playsinline src="v12-transmission.mp4" data-src-high="v12-transmission.mp4" data-src-light="l-v12-transmission.mp4" data-path="/pp3/v12-transmission" data-title="احتياطات حسب طريقة الانتقال"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v12-transmission.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-TransmissionBasedPrecautions-slides.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l13">
@@ -204,7 +231,8 @@
         </div>
         <span class="dur">5:40</span>
       </div>
-      <video controls preload="none" playsinline src="v13-antt.mp4"></video>
+      <video controls preload="none" playsinline src="v13-antt.mp4" data-src-high="v13-antt.mp4" data-src-light="l-v13-antt.mp4" data-path="/pp3/v13-antt" data-title="ANTT — Aseptic Non-Touch Technique"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v13-antt.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-ANTT-slides.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l14">
@@ -217,7 +245,8 @@
         </div>
         <span class="dur">9:12</span>
       </div>
-      <video controls preload="none" playsinline src="v14-safeinj.mp4"></video>
+      <video controls preload="none" playsinline src="v14-safeinj.mp4" data-src-high="v14-safeinj.mp4" data-src-light="l-v14-safeinj.mp4" data-path="/pp3/v14-safeinj" data-title="الحقن الآمن بالتفصيل"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v14-safeinj.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-SafeInjection-slides.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l15">
@@ -230,7 +259,8 @@
         </div>
         <span class="dur">7:27</span>
       </div>
-      <video controls preload="none" playsinline src="v15-lab.mp4"></video>
+      <video controls preload="none" playsinline src="v15-lab.mp4" data-src-high="v15-lab.mp4" data-src-light="l-v15-lab.mp4" data-path="/pp3/v15-lab" data-title="أمان المعمل"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v15-lab.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-lab.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l16">
@@ -243,7 +273,8 @@
         </div>
         <span class="dur">5:41</span>
       </div>
-      <video controls preload="none" playsinline src="v16-swab.mp4"></video>
+      <video controls preload="none" playsinline src="v16-swab.mp4" data-src-high="v16-swab.mp4" data-src-light="l-v16-swab.mp4" data-path="/pp3/v16-swab" data-title="أمان المسحات وسحب الدم"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v16-swab.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-swab.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l17">
@@ -256,7 +287,8 @@
         </div>
         <span class="dur">5:55</span>
       </div>
-      <video controls preload="none" playsinline src="v17-iv.mp4"></video>
+      <video controls preload="none" playsinline src="v17-iv.mp4" data-src-high="v17-iv.mp4" data-src-light="l-v17-iv.mp4" data-path="/pp3/v17-iv" data-title="الحقن الوريدي (IV)"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v17-iv.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-iv.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l18">
@@ -269,7 +301,8 @@
         </div>
         <span class="dur">5:38</span>
       </div>
-      <video controls preload="none" playsinline src="v18-cann.mp4"></video>
+      <video controls preload="none" playsinline src="v18-cann.mp4" data-src-high="v18-cann.mp4" data-src-light="l-v18-cann.mp4" data-path="/pp3/v18-cann" data-title="تركيب الكانيولا (Cannulation)"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v18-cann.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-cann.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l19">
@@ -282,7 +315,8 @@
         </div>
         <span class="dur">6:14</span>
       </div>
-      <video controls preload="none" playsinline src="v19-ven.mp4"></video>
+      <video controls preload="none" playsinline src="v19-ven.mp4" data-src-high="v19-ven.mp4" data-src-light="l-v19-ven.mp4" data-path="/pp3/v19-ven" data-title="سحب الدم وجمع العينات (Venipuncture)"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v19-ven.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-ven.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l20">
@@ -295,7 +329,8 @@
         </div>
         <span class="dur">5:49</span>
       </div>
-      <video controls preload="none" playsinline src="v20-neb.mp4"></video>
+      <video controls preload="none" playsinline src="v20-neb.mp4" data-src-high="v20-neb.mp4" data-src-light="l-v20-neb.mp4" data-path="/pp3/v20-neb" data-title="البخار والاستنشاق (Nebulization)"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v20-neb.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-neb.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l21">
@@ -308,7 +343,8 @@
         </div>
         <span class="dur">7:35</span>
       </div>
-      <video controls preload="none" playsinline src="v21-o2.mp4"></video>
+      <video controls preload="none" playsinline src="v21-o2.mp4" data-src-high="v21-o2.mp4" data-src-light="l-v21-o2.mp4" data-path="/pp3/v21-o2" data-title="العلاج بالأكسجين (Oxygen Therapy)"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v21-o2.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-o2.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l22">
@@ -321,7 +357,8 @@
         </div>
         <span class="dur">8:00</span>
       </div>
-      <video controls preload="none" playsinline src="v22-icu.mp4"></video>
+      <video controls preload="none" playsinline src="v22-icu.mp4" data-src-high="v22-icu.mp4" data-src-light="l-v22-icu.mp4" data-path="/pp3/v22-icu" data-title="العناية المركزة (ICU)"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v22-icu.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-icu.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l23">
@@ -334,7 +371,8 @@
         </div>
         <span class="dur">6:59</span>
       </div>
-      <video controls preload="none" playsinline src="v23-cold.mp4"></video>
+      <video controls preload="none" playsinline src="v23-cold.mp4" data-src-high="v23-cold.mp4" data-src-light="l-v23-cold.mp4" data-path="/pp3/v23-cold" data-title="أمراض البرد والارتفاع"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v23-cold.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-cold.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l24">
@@ -347,7 +385,8 @@
         </div>
         <span class="dur">4:45</span>
       </div>
-      <video controls preload="none" playsinline src="v24-wound.mp4"></video>
+      <video controls preload="none" playsinline src="v24-wound.mp4" data-src-high="v24-wound.mp4" data-src-light="l-v24-wound.mp4" data-path="/pp3/v24-wound" data-title="الإسعاف الأولي للجروح"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v24-wound.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-wound.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l25">
@@ -360,7 +399,8 @@
         </div>
         <span class="dur">6:05</span>
       </div>
-      <video controls preload="none" playsinline src="v25-burn.mp4"></video>
+      <video controls preload="none" playsinline src="v25-burn.mp4" data-src-high="v25-burn.mp4" data-src-light="l-v25-burn.mp4" data-path="/pp3/v25-burn" data-title="الإسعاف الأولي للحروق"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v25-burn.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-burn.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l26">
@@ -373,7 +413,8 @@
         </div>
         <span class="dur">6:11</span>
       </div>
-      <video controls preload="none" playsinline src="v26-shock.mp4"></video>
+      <video controls preload="none" playsinline src="v26-shock.mp4" data-src-high="v26-shock.mp4" data-src-light="l-v26-shock.mp4" data-path="/pp3/v26-shock" data-title="النزيف والصدمة"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v26-shock.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-shock.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l27">
@@ -386,7 +427,8 @@
         </div>
         <span class="dur">6:38</span>
       </div>
-      <video controls preload="none" playsinline src="v27-suturing.mp4"></video>
+      <video controls preload="none" playsinline src="v27-suturing.mp4" data-src-high="v27-suturing.mp4" data-src-light="l-v27-suturing.mp4" data-path="/pp3/v27-suturing" data-title="الخياطة والتخدير الموضعي"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v27-suturing.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-suturing.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l28">
@@ -399,7 +441,8 @@
         </div>
         <span class="dur">6:43</span>
       </div>
-      <video controls preload="none" playsinline src="v28-ngt.mp4"></video>
+      <video controls preload="none" playsinline src="v28-ngt.mp4" data-src-high="v28-ngt.mp4" data-src-light="l-v28-ngt.mp4" data-path="/pp3/v28-ngt" data-title="أنبوب المعدة من الأنف"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v28-ngt.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-ngt.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l29">
@@ -412,7 +455,8 @@
         </div>
         <span class="dur">6:56</span>
       </div>
-      <video controls preload="none" playsinline src="v30-or.mp4"></video>
+      <video controls preload="none" playsinline src="v30-or.mp4" data-src-high="v30-or.mp4" data-src-light="l-v30-or.mp4" data-path="/pp3/v30-or" data-title="غرفة العمليات"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v30-or.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-or.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
     <article class="lesson" id="l30">
@@ -425,10 +469,57 @@
         </div>
         <span class="dur">7:18</span>
       </div>
-      <video controls preload="none" playsinline src="v29-scrub.mp4"></video>
+      <video controls preload="none" playsinline src="v29-scrub.mp4" data-src-high="v29-scrub.mp4" data-src-light="l-v29-scrub.mp4" data-path="/pp3/v29-scrub" data-title="الغسل الجراحي والأفرول والجوانتي"></video>
+      <div class="ctl"><div class="qual" role="group" aria-label="جودة الفيديو"><button type="button" class="q on" data-q="high">جودة عالية</button><button type="button" class="q" data-q="light">خفيف للموبايل</button></div><a class="dl" href="v29-scrub.mp4" download>تحميل الفيديو</a></div>
       <a class="slides" href="PP3-scrub.pdf" target="_blank" rel="noopener">سلايدات الدرس (PDF)</a>
     </article>
+  <section class="rev" id="revision">
+    <span class="tag">المراجعة الشاملة</span>
+    <h2>مراجعة الكتاب كله في فيديو واحد</h2>
+    <p>الـ 30 شابتر بالترتيب، حوالي دقيقتين ونص لكل شابتر: الفكرة الأساسية، والأرقام اللي بتتسأل، وحالة من الورد، ونقطة الامتحان.</p>
+    <span class="meta">74 دقيقة · 30 شابتر</span>
+    <video controls preload="none" playsinline src="pp3-revision.mp4" data-src-high="pp3-revision.mp4" data-src-light="l-pp3-revision.mp4" data-path="/pp3/revision" data-title="مراجعة PP3 الشاملة"></video>
+    <div class="ctl">
+      <div class="qual" role="group" aria-label="جودة الفيديو">
+        <button type="button" class="q on" data-q="high">جودة عالية</button>
+        <button type="button" class="q" data-q="light">خفيف للموبايل</button>
+      </div>
+      <a class="dl" href="pp3-revision.mp4" download>تحميل الفيديو</a>
+      
+    </div>
+  </section>
 </main>
 <footer>اتعملت من كتاب PP3 — الشرح بالمصري والمصطلحات بالإنجليزي.</footer>
+<script>
+(function () {
+  // quality switch: swap the player source and the download link, keep the position
+  document.querySelectorAll('.lesson, .rev').forEach(function (card) {
+    var v = card.querySelector('video'), dl = card.querySelector('.dl');
+    if (!v) return;
+    card.querySelectorAll('.q').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var q = btn.getAttribute('data-q'), src = v.getAttribute('data-src-' + q);
+        if (!src || v.getAttribute('src') === src) return;
+        card.querySelectorAll('.q').forEach(function (x) { x.classList.toggle('on', x === btn); });
+        var t = v.currentTime || 0;
+        v.src = src; dl.href = src; v.load();
+        v.addEventListener('loadedmetadata', function h() { try { v.currentTime = t; } catch (e) {} v.removeEventListener('loadedmetadata', h); });
+      });
+    });
+  });
+
+  // play counter: one hit per video per page view, read in the GoatCounter dashboard
+  var hit = {};
+  function send(path, title) {
+    if (!path || hit[path]) return; hit[path] = 1;
+    var u = 'https://zms58.goatcounter.com/count?p=' + encodeURIComponent(path) +
+            '&t=' + encodeURIComponent(title || document.title) + '&r=' + encodeURIComponent(location.href);
+    new Image().src = u;
+  }
+  document.querySelectorAll('video').forEach(function (v) {
+    v.addEventListener('play', function () { send(v.getAttribute('data-path'), v.getAttribute('data-title')); }, { once: true });
+  });
+})();
+</script>
 </body>
 </html>
